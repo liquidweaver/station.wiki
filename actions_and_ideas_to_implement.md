@@ -26,5 +26,5 @@
 26. A player (as an alien in the larva stage) scurries into an air vent. The player is no longer visible, and can move around to other vents in tiles next to them.
 27. A player is a cultist. Upon saying a magic word form Narsie, they are teleported to a location where a rune is painted on the floor in blood.
 28. A player is a scientist. They have completed a personal teleporter using the proto lathe. They use it to teleport to an associated teleporter.
-29 ... the scientist unknowingly uses a broken teleporter. They are teleported randomly, they end up in space. Whoops.
-30 A player kills another player with a knife, leaving fingerprints on the knife.
+29. ... the scientist unknowingly uses a broken teleporter. They are teleported randomly, they end up in space. Whoops.
+30. A player kills another player with a knife, leaving fingerprints on the knife.

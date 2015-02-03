@@ -18,7 +18,7 @@
 18. As a syndicate, say the key word (activating your freedom implant and opening handcuffs on you)
 19. Add an ingredient to a beaker. When the beaker contains 3 or 4 specific ingredients, the beaker then contains a new chemical
 20. When a proto lathe has the right components, 1 minute after activation a new object is created.
-21. A miner hops into a ripley mech and walk around.
+21. A miner hops into a ripley mech and walks around.
 22. A syndicate hops into his gygax mech and has a ton of explosives and armor
 23. A player sneezes, infecting anyone within one square around them with the virus they are carrying.
 24. A player walks over an infected pool of blood, infecting them with a contagion
@@ -27,4 +27,4 @@
 27. A player is a cultist. Upon saying a magic word form Narsie, they are teleported to a location where a rune is painted on the floor in blood.
 28. A player is a scientist. They have completed a personal teleporter using the proto lathe. They use it to teleport to an associated teleporter.
 29 ... the scientist unknowingly uses a broken teleporter. They are teleported randomly, they end up in space. Whoops.
-
+30 A player kills another player with a knife, leaving fingerprints on the knife.
